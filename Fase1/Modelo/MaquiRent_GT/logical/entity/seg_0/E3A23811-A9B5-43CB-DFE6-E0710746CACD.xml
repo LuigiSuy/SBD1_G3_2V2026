@@ -1,0 +1,151 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E3A23811-A9B5-43CB-DFE6-E0710746CACD" name="CLIENTE">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:01:53 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_cliente" id="C7AD55A0-7C62-FC76-EA3A-41F27ECDADEB">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:01:56 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_cliente" id="057048AA-A227-83E3-D892-68D637D513C8">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:02:24 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo_documento" id="388AAFC0-4F44-D3BE-162A-5F6F2A622597">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:02:39 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_documento" id="143D2526-D213-9245-1808-20C159BA157F">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:14:15 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="FE080A68-D672-7CAC-4C80-A88C33C5FD1C">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:14:50 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono" id="297980AC-2CAF-3EBE-53F6-1B8731FFC2E7">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:15:14 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="correo" id="EBA3D10A-0FCC-CE6B-0582-216BF0761263">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:15:30 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_razon_social" id="5EBE6A8B-3695-B69D-8DAB-8D05AC923B38">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:55:34 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150</dataTypeSize>
+<ownDataTypeParameters>150,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1F491F70-6102-8422-1A78-B28115A042AB" name="CLIENTE PK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:02:14 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C7AD55A0-7C62-FC76-EA3A-41F27ECDADEB</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="1321C645-B6C2-927D-6959-12D3160D71E8" name="UK_CLIENTE_DOC">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:13:19 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<newElementsIDs>388AAFC0-4F44-D3BE-162A-5F6F2A622597,143D2526-D213-9245-1808-20C159BA157F</newElementsIDs>
+<usedAttributes>
+<attributeRef>388AAFC0-4F44-D3BE-162A-5F6F2A622597</attributeRef>
+<attributeRef>143D2526-D213-9245-1808-20C159BA157F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

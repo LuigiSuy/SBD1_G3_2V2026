@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="MaquiRent_GT" id="899DD249-2801-CA3F-7605-AE0A6A5023DE" version="3.5">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 21:40:19 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>899DD249-2801-CA3F-7605-AE0A6A5023DE</designId>
+</OSDM_Design>

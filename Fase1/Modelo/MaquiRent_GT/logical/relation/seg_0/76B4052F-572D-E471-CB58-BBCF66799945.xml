@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="ubica" directorySegmentName="seg_0" id="76B4052F-572D-E471-CB58-BBCF66799945">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 22:29:56 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<sourcePk>E24595D3-392F-4ADE-F804-AC0B6DA4AEE3</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>Tiene varias</nameOnSource>
+<nameOnTarget>Tiene un</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>8B909BC2-6A00-FAEC-0B66-AEE00267FBCB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B1A40B07-8101-5117-69F7-DCBC33EB8F6C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="BD2C6C20-2640-D83C-15AC-CE17597A37CC" name="CATEGORIA">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 00:41:03 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_categoria" id="68F17C0D-0418-12B1-EB75-ECA76E70CBDF">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 00:41:10 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="8E1E5816-5D50-8A1F-35B0-6A9BE68B8F1E">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 00:41:31 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E5CBDC8D-DD0D-8CD0-A17E-2B361617359B" name="CATEGORIA PK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 00:41:23 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>68F17C0D-0418-12B1-EB75-ECA76E70CBDF</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="BC90F221-3EE7-30CC-4E9D-B422E5C04F39" name="UK_CATEGORIA_NOMBRE">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 00:49:24 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<newElementsIDs>8E1E5816-5D50-8A1F-35B0-6A9BE68B8F1E</newElementsIDs>
+<usedAttributes>
+<attributeRef>8E1E5816-5D50-8A1F-35B0-6A9BE68B8F1E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

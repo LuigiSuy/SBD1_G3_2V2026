@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="236D309F-5A2A-A8B3-2F2E-CF550FC09DD1" name="DEPARTAMENTO">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 21:43:34 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_departamento" id="01C63417-BF22-55A2-2440-6EA551ADB48C">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 21:46:07 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="E55F8995-63CC-FE4C-5ABE-54AC8959F6B5">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 21:46:36 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C975F6B3-77AE-A8CE-4BE3-D1007C7880D5" name="DEPARTAMENTO PK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 21:46:28 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>01C63417-BF22-55A2-2440-6EA551ADB48C</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="FEF865BE-3290-9C7E-D7DE-1D175B0ECBD3" name="UK_DEPTO_NOMBRE">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-11 21:50:44 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<engineerTo>
+<item key="22FAF843-E1A8-78D1-D298-EB2F4FCF756F" value="true"/>
+</engineerTo>
+<newElementsIDs>E55F8995-63CC-FE4C-5ABE-54AC8959F6B5</newElementsIDs>
+<usedAttributes>
+<attributeRef>E55F8995-63CC-FE4C-5ABE-54AC8959F6B5</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
