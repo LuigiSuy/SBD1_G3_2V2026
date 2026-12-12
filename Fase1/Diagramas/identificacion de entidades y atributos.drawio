@@ -1,0 +1,133 @@
+<mxfile host="app.diagrams.net" type="device">
+<diagram name="Figura 1" id="fig1"><mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="270" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="fig1_ed1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig1_a0" target="fig1_DEP"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig1_ed2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig1_a1" target="fig1_DEP"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig1_ed3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig1_a2" target="fig1_MUN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig1_ed4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig1_a3" target="fig1_MUN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig1_ed5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig1_a4" target="fig1_SUC"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig1_ed6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig1_a5" target="fig1_SUC"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig1_ed7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig1_a6" target="fig1_SUC"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig1_ed8" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig1_a7" target="fig1_SUC"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig1_DEP" value="DEPARTAMENTO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="70.0" y="115.0" width="120" height="36" as="geometry"/></mxCell>
+<mxCell id="fig1_MUN" value="MUNICIPIO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="295.0" y="115.0" width="120" height="36" as="geometry"/></mxCell>
+<mxCell id="fig1_SUC" value="SUCURSAL" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="508.0" y="115.0" width="120" height="36" as="geometry"/></mxCell>
+<mxCell id="fig1_a0" value="id_departamento" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="67.7" y="43.0" width="124.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig1_a1" value="nombre" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="93.7" y="189.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig1_a2" value="id_municipio" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="304.0" y="43.0" width="102.0" height="34" as="geometry"/></mxCell>
+<mxCell id="fig1_a3" value="nombre" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="318.7" y="189.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig1_a4" value="id_sucursal" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="481.7" y="43.0" width="92.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig1_a5" value="nombre" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="581.7" y="43.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig1_a6" value="direccion" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="485.3" y="189.0" width="79.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig1_a7" value="telefono" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="574.7" y="189.0" width="72.7" height="34" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram>
+<diagram name="Figura 2" id="fig2"><mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="270" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="fig2_ed1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig2_a0" target="fig2_EMP"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig2_ed2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig2_a1" target="fig2_EMP"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig2_ed3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig2_a2" target="fig2_EMP"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig2_ed4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig2_a3" target="fig2_EMP"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig2_ed5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig2_a4" target="fig2_EMP"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig2_ed6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig2_a5" target="fig2_EMP"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig2_EMP" value="EMPLEADO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="295.0" y="115.0" width="130" height="36" as="geometry"/></mxCell>
+<mxCell id="fig2_a0" value="id_empleado" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="109.0" y="43.0" width="102.0" height="34" as="geometry"/></mxCell>
+<mxCell id="fig2_a1" value="nombre" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="323.7" y="43.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig2_a2" value="correo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="528.0" y="43.0" width="64" height="34" as="geometry"/></mxCell>
+<mxCell id="fig2_a3" value="telefono" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="123.7" y="189.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig2_a4" value="fecha_contratacion" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="294.3" y="189.0" width="131.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig2_a5" value="cargo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="528.0" y="189.0" width="64" height="34" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram>
+<diagram name="Figura 3" id="fig3"><mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="350" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="fig3_ed1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a0" target="fig3_CLI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_ed2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a1" target="fig3_CLI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_ed3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a2" target="fig3_CLI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_ed4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a3" target="fig3_CLI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_ed5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a4" target="fig3_CLI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_ed6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a5" target="fig3_CLI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_ed7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a6" target="fig3_CLI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_ed8" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a7" target="fig3_a3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_ed9" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig3_a8" target="fig3_a3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig3_CLI" value="CLIENTE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="295.0" y="120.0" width="130" height="36" as="geometry"/></mxCell>
+<mxCell id="fig3_a0" value="id_cliente" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="107.7" y="43.0" width="84.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig3_a1" value="tipo_cliente" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="313.0" y="43.0" width="94.0" height="34" as="geometry"/></mxCell>
+<mxCell id="fig3_a2" value="nombre_razon_social" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="486.3" y="43.0" width="147.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig3_a3" value="documento" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="95.7" y="193.0" width="88.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig3_a4" value="direccion" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="235.3" y="193.0" width="79.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig3_a5" value="telefono" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="348.7" y="193.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig3_a6" value="correo (opcional)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="500.3" y="193.0" width="119.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig3_a7" value="tipo_documento" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="37.3" y="271.0" width="115.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig3_a8" value="numero_documento" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="166.0" y="271.0" width="138.0" height="34" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram>
+<diagram name="Figura 4" id="fig4"><mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="470" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="fig4_ed1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a0" target="fig4_CAT"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a1" target="fig4_CAT"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a2" target="fig4_MAR"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a3" target="fig4_MAR"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a4" target="fig4_MOD"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a5" target="fig4_MOD"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a6" target="fig4_MOD"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed8" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a7" target="fig4_MOD"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed9" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a8" target="fig4_UNI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed10" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a9" target="fig4_UNI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed11" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a10" target="fig4_UNI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_ed12" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig4_a11" target="fig4_UNI"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig4_CAT" value="CATEGORIA" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="130.0" y="115.0" width="120" height="36" as="geometry"/></mxCell>
+<mxCell id="fig4_MAR" value="MARCA" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="470.0" y="115.0" width="120" height="36" as="geometry"/></mxCell>
+<mxCell id="fig4_MOD" value="MODELO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="135.0" y="315.0" width="110" height="36" as="geometry"/></mxCell>
+<mxCell id="fig4_UNI" value="UNIDAD" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="465.0" y="315.0" width="130" height="36" as="geometry"/></mxCell>
+<mxCell id="fig4_a0" value="id_categoria" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="141.0" y="43.0" width="98.0" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a1" value="nombre" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="153.7" y="183.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a2" value="id_marca" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="488.3" y="43.0" width="83.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a3" value="nombre" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="493.7" y="183.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a4" value="id_modelo" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="96.3" y="243.0" width="87.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a5" value="nombre" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="198.7" y="243.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a6" value="descripcion" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="84.3" y="383.0" width="91.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a7" value="tarifa_diaria" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="194.7" y="383.0" width="100.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a8" value="id_unidad" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="432.7" y="243.0" width="84.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a9" value="numero_serie" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="531.3" y="243.0" width="107.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a10" value="fecha_adquisicion" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="396.3" y="383.0" width="127.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig4_a11" value="estado_operativo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="537.0" y="383.0" width="122.0" height="34" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram>
+<diagram name="Figura 5" id="fig5"><mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="530" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="fig5_ed1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a0" target="fig5_CON"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_ed2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a1" target="fig5_CON"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_ed3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a2" target="fig5_CON"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_ed4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a3" target="fig5_CON"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_ed5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a4" target="fig5_CON"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_ed6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a5" target="fig5_PAG"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_ed7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a6" target="fig5_PAG"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_ed8" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a7" target="fig5_PAG"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_ed9" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig5_a8" target="fig5_PAG"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig5_CON" value="CONTRATO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="295.0" y="120.0" width="130" height="36" as="geometry"/></mxCell>
+<mxCell id="fig5_PAG" value="PAGO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="305.0" y="370.0" width="110" height="36" as="geometry"/></mxCell>
+<mxCell id="fig5_a0" value="id_contrato" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="95.0" y="43.0" width="90.0" height="34" as="geometry"/></mxCell>
+<mxCell id="fig5_a1" value="fecha_inicio" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="262.3" y="43.0" width="95.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig5_a2" value="fecha_prevista_devolucion" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="452.3" y="43.0" width="175.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig5_a3" value="estado" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="237.7" y="193.0" width="64.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig5_a4" value="importe_total" style="ellipse;whiteSpace=wrap;html=1;dashed=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="407.7" y="193.0" width="104.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig5_a5" value="id_pago" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="213.7" y="293.0" width="72.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig5_a6" value="fecha" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="438.0" y="293.0" width="64" height="34" as="geometry"/></mxCell>
+<mxCell id="fig5_a7" value="monto" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="218.0" y="443.0" width="64" height="34" as="geometry"/></mxCell>
+<mxCell id="fig5_a8" value="metodo_pago" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="419.0" y="443.0" width="102.0" height="34" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram>
+<diagram name="Figura 6" id="fig6"><mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="720" pageHeight="450" math="0" shadow="0"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="fig6_ed1" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a0" target="fig6_DEV"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_ed2" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a1" target="fig6_DEV"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_ed3" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a2" target="fig6_MAN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_ed4" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a3" target="fig6_MAN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_ed5" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a4" target="fig6_MAN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_ed6" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a5" target="fig6_MAN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_ed7" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a6" target="fig6_MAN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_ed8" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a7" target="fig6_MAN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_ed9" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="fig6_a8" target="fig6_MAN"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="fig6_DEV" value="DEVOLUCION" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="300.0" y="110.0" width="120" height="36" as="geometry"/></mxCell>
+<mxCell id="fig6_MAN" value="MANTENIMIENTO" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="285.0" y="290.0" width="150" height="36" as="geometry"/></mxCell>
+<mxCell id="fig6_a0" value="id_devolucion" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="167.7" y="43.0" width="104.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig6_a1" value="fecha_real_devolucion" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="423.7" y="43.0" width="152.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig6_a2" value="id_mantenimiento" style="ellipse;whiteSpace=wrap;html=1;fontStyle=4;" vertex="1" parent="1"><mxGeometry x="93.7" y="213.0" width="132.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig6_a3" value="tipo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="328.0" y="213.0" width="64" height="34" as="geometry"/></mxCell>
+<mxCell id="fig6_a4" value="fecha_inicio" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="512.3" y="213.0" width="95.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig6_a5" value="fecha_fin" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="89.7" y="363.0" width="80.7" height="34" as="geometry"/></mxCell>
+<mxCell id="fig6_a6" value="descripcion" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="234.3" y="363.0" width="91.3" height="34" as="geometry"/></mxCell>
+<mxCell id="fig6_a7" value="costo" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="398.0" y="363.0" width="64" height="34" as="geometry"/></mxCell>
+<mxCell id="fig6_a8" value="estado" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="527.7" y="363.0" width="64.7" height="34" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram>
+</mxfile>
