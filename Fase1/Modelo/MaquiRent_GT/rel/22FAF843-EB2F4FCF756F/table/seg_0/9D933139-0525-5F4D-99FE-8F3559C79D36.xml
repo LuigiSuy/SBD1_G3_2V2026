@@ -1,0 +1,132 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9D933139-0525-5F4D-99FE-8F3559C79D36" name="MODELO">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>17F9B028-1A32-60B8-242B-5D7F017E9808</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_modelo" id="46D28283-8725-82FB-0D61-02935FA4E9F5">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>2F51CA85-02BB-B4A4-AF0B-34876307DD92</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="9B8E9637-BF03-3B89-9E3D-11718835219C">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>84962AA5-CF2B-BAD1-DA29-613650E5D6B9</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="A5343C3B-B1F5-D0BB-50DC-30B7293E77FA">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>108FA7A3-6FD6-4BE0-4F75-0A5049919CC1</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 CHAR</dataTypeSize>
+<ownDataTypeParameters>250 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tarifa_diaria" id="0BBF09F2-32B4-BEBD-C8E5-6F2F31C36182">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>E9BCE494-1799-9DA4-1378-12948C006A87</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="tarifa_diaria &gt; 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CATEGORIA_id_categoria" id="E1998DC0-4FC3-51D7-190B-6A1E5EB8D26A">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>42D67FCD-0F38-C8F7-B929-7B4244668986</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EB88E172-24BD-19C4-DA64-B22C20269755" referredColumn="C76F7D37-B63D-0CBA-A72D-076BC1CBC2E4"/>
+</associations>
+</Column>
+<Column name="MARCA_id_marca" id="0310C48B-A9CB-CD10-857F-4B198A6204D6">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>555E163D-AE7D-C49E-AD9A-F4BD1873C510</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="498B9FEE-8187-B7E9-5960-8E14753B22C9" referredColumn="54621FEE-4863-481B-8557-2A0074F1C9B2"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="577D14E3-F7F9-0413-D1F5-98085CA7A724" name="MODELO_PK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>3D648578-E597-13A4-E8D4-48E72208B2F1</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="46D28283-8725-82FB-0D61-02935FA4E9F5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="58EBF890-CCB8-758F-28C6-B343B82332EC" name="MODELO_CATEGORIA_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>B0BD408A-B4AB-13CA-2B89-80ED7FE3DA9A</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E1998DC0-4FC3-51D7-190B-6A1E5EB8D26A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="69BA3B04-BE47-974B-D448-46BF792BAF5D" name="MODELO_MARCA_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>22184E0B-8B94-4726-7EF5-43C98C8A16FB</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0310C48B-A9CB-CD10-857F-4B198A6204D6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

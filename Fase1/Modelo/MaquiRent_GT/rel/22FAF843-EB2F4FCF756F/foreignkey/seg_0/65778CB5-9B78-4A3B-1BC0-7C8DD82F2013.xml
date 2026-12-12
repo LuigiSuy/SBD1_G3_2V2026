@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="65778CB5-9B78-4A3B-1BC0-7C8DD82F2013" containerWithKeyObject="272572DE-3CA1-D3F5-8A72-31878982EBCE" localFKIndex="DFEBB5C0-6313-B065-9359-E6882B648507" name="SUCURSAL_MUNICIPIO_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>76B4052F-572D-E471-CB58-BBCF66799945</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<referredTableLongName>MUNICIPIO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AE943764-DE24-5B80-EA24-3F325F6AB1E7</referredTableID>
+<keyObject>E328A969-FA5D-DE5E-47BF-3EB1798668B8</keyObject>
+<referredKeyID>E328A969-FA5D-DE5E-47BF-3EB1798668B8</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_municipio</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

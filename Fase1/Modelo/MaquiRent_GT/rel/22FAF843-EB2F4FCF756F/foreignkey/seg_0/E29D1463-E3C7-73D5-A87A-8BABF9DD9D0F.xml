@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E29D1463-E3C7-73D5-A87A-8BABF9DD9D0F" containerWithKeyObject="A06AF3DD-7340-51F3-7F2A-B4C81869C5FB" localFKIndex="E61CEB32-D8C5-15A8-B65A-4D8A2021C046" name="EMPLEADO_SUCURSAL_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>F871E3AB-2188-D4F8-7BCC-0A9E5BA17749</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<referredTableLongName>SUCURSAL</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>272572DE-3CA1-D3F5-8A72-31878982EBCE</referredTableID>
+<keyObject>F1B58EE2-B9B4-C0C5-AAD8-942E7AC41243</keyObject>
+<referredKeyID>F1B58EE2-B9B4-C0C5-AAD8-942E7AC41243</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_sucursal</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

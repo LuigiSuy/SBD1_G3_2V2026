@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="05873C12-96A7-09C4-8192-DA1615846EB9" containerWithKeyObject="5D9CDEE9-7AAC-83A2-D8B9-A7B685014BFA" localFKIndex="05BE533B-46A5-88EC-76AB-66FE5F82C45E" name="INSPECCION_DEVOLUCION_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>8D88E7E9-6F46-059C-64BB-6D4D1CD2EF24</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<referredTableLongName>DEVOLUCION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>ED154FC2-0660-C86F-91BA-D07633481090</referredTableID>
+<keyObject>DB8EF91C-A868-00C3-AE2E-19EF14C7DBD7</keyObject>
+<referredKeyID>DB8EF91C-A868-00C3-AE2E-19EF14C7DBD7</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_devolucion</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

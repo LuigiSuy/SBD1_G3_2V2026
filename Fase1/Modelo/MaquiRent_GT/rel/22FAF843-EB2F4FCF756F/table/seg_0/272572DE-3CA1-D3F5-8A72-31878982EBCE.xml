@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="272572DE-3CA1-D3F5-8A72-31878982EBCE" name="SUCURSAL">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>B1A40B07-8101-5117-69F7-DCBC33EB8F6C</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_sucursal" id="D8E1E6DB-FDE9-0867-B8D8-6AB743D2D53B">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>7B42FDA3-D312-C296-F983-8BDA3BEAD66A</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="89F89335-C13A-F044-1607-B29D94B7E149">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>53FD0537-6C03-7641-3BBE-7FCB2215B21C</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="167E1360-6F7C-092D-BD9B-396BAEE0E4F8">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>6A83D41D-C12B-D48A-A3ED-70364F9A0565</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="51846FFA-4450-A60D-70A3-26F66021EA6C">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>38E2A042-255C-8FC2-88DA-AFABD785BAB5</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="MUNICIPIO_id_municipio" id="C8C06B22-E1EE-DEB4-9E4A-35D011246C6F">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>9200130D-88F1-76EF-D230-5D68659B5B51</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="65778CB5-9B78-4A3B-1BC0-7C8DD82F2013" referredColumn="98474D4E-5753-F6E3-2F11-778EA9203658"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F1B58EE2-B9B4-C0C5-AAD8-942E7AC41243" name="SUCURSAL_PK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>49E56B54-F281-DAF5-E438-37448FF094E6</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D8E1E6DB-FDE9-0867-B8D8-6AB743D2D53B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DFEBB5C0-6313-B065-9359-E6882B648507" name="SUCURSAL_MUNICIPIO_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>76B4052F-572D-E471-CB58-BBCF66799945</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C8C06B22-E1EE-DEB4-9E4A-35D011246C6F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,222 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1026F5E9-3382-E34C-D0F7-1867F88D985C" name="MANTENIMIENTO">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>0F11C7B3-7419-DEAE-4416-E9ED500884D7</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_mantenimiento" id="1689D220-ABC2-6D4B-6F7F-9B201FF3207E">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>D6A81F72-012B-38C8-AE73-35EDC7796BDC</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo" id="61BB1AF1-667F-60B5-55AC-6436DED0D2F0">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>FE9ACF20-37C3-1749-2788-FF5E156E82DC</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="tipo IN (&apos;Preventivo&apos;, &apos;Correctivo&apos;)"/>
+</checkConstraint>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inicio" id="9A85BD30-295F-5F39-3573-8B54F0F297D5">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>AE9680A5-3CAC-A260-869D-90FE33FB563C</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_fin" id="B093D6DE-F107-0EBB-452D-B1BDDDED11C5">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>C9B257BC-778A-6E3D-D21D-0B96C7A668BF</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="D28FA5C4-F17B-04A4-1AAD-EF4464B37F42">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>41001914-615C-FE1D-670B-A669328E6EA6</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>250 CHAR</dataTypeSize>
+<ownDataTypeParameters>250 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="costo" id="BBA151C6-5147-5070-DDA6-421FB85FFFDC">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>4338ED79-792A-D3CF-5B06-6B062620AD93</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="costo &gt;= 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="D88AE373-27E1-73B7-19D5-B7AB04A68F57">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>5D723EE8-0D63-A858-8EF2-24B648E372C2</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>35 CHAR</dataTypeSize>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="estado IN (&apos;En Proceso&apos;, &apos;Completado Satisfactoriamente&apos;, &apos;Completado Sin Exito&apos;)"/>
+</checkConstraint>
+<defaultValue>&apos;En Proceso&apos;</defaultValue>
+<ownDataTypeParameters>35 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="UNIDAD_id_unidad" id="52E19330-BE26-08A7-903A-9670EDEDFC1E">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>A22DBD18-9564-FC53-1D42-B7619F934084</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F397AE5C-49D3-BB23-3D71-CD6532F1456C" referredColumn="F68381D8-4A89-C45D-9FBF-482932A84256"/>
+</associations>
+</Column>
+<Column name="EMPLEADO_id_empleado" id="BDAD58F1-884F-D98A-9ECC-896BBD2A4462">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>E35A8828-C383-12B3-1B94-B05E7A71F275</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3D35CE15-8DAA-08E3-E4CE-157C87C73491" referredColumn="683007F7-9B59-32F9-CF37-662F47DF1F2F"/>
+</associations>
+</Column>
+<Column name="INSPECCION_id_inspeccion" id="8360D2A4-3692-9D68-0687-DF314EFE5CBF">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>645C7E01-5451-227F-99E5-250BFF1C229B</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F6ED3CAB-229A-D837-C1F2-8DC85DB91FD1" referredColumn="77F237D7-C761-1C14-902F-87C38610D6EF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="035C9BF4-8BC0-1730-5EB0-C40E9380ABD0" name="MANTENIMIENTO_PK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>93E6D2F7-7988-36DA-5501-E0F51A23BA98</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1689D220-ABC2-6D4B-6F7F-9B201FF3207E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B14914DE-FDE0-1B06-2CDE-758D0EB4CDA2" name="MANTENIMIENTO__IDX">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>B4C07227-630B-E0ED-D36E-D543EF0F4BDF</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="8360D2A4-3692-9D68-0687-DF314EFE5CBF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5CA8F6C0-9925-A853-DC90-E6C885F6623B" name="MANTENIMIENTO_UNIDAD_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>6058E646-F4A0-99A2-0548-25DF64E4931B</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="52E19330-BE26-08A7-903A-9670EDEDFC1E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A514A080-6705-4190-7773-8DDDA890F185" name="MANTENIMIENTO_EMPLEADO_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>48EFE629-2FCC-3111-0913-57EB081D9C4F</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BDAD58F1-884F-D98A-9ECC-896BBD2A4462"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="36058E83-925D-BFC0-C9FE-5524EC52E8C9" name="MANTENIMIENTO_INSPECCION_FK">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 03:58:16 UTC</createdTime>
+<generatorID>B4C07227-630B-E0ED-D36E-D543EF0F4BDF</generatorID>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8360D2A4-3692-9D68-0687-DF314EFE5CBF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_MANT_FECHAS" directorySegmentName="seg_0" id="F021ED73-2848-738A-DDF9-5BB4970EAE75">
+<createdBy>luigu</createdBy>
+<createdTime>2026-12-12 04:45:41 UTC</createdTime>
+<ownerDesignName>MaquiRent_GT</ownerDesignName>
+<rule><![CDATA[fecha_fin IS NULL OR fecha_fin >= fecha_inicio]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>
