@@ -37,7 +37,7 @@ CREATE TABLE CLIENTE
 
 ALTER TABLE CLIENTE 
     ADD 
-    CHECK (tipo_cliente IN ('Individual', 'Empresa')) 
+    CHECK (tipo_cliente IN ('individual', 'empresa')) 
 ;
 
 ALTER TABLE CLIENTE 
@@ -51,7 +51,7 @@ CREATE TABLE CONTRATO
      id_contrato               VARCHAR2 (10 CHAR)  NOT NULL , 
      fecha_inicio              DATE  NOT NULL , 
      fecha_prevista_devolucion DATE  NOT NULL , 
-     estado                    VARCHAR2 (20 CHAR) DEFAULT 'Activo'  NOT NULL , 
+     estado                    VARCHAR2 (20 CHAR) DEFAULT 'activo'  NOT NULL , 
      CLIENTE_id_cliente        VARCHAR2 (10 CHAR)  NOT NULL , 
      SUCURSAL_id_sucursal      VARCHAR2 (10 CHAR)  NOT NULL , 
      EMPLEADO_id_empleado      VARCHAR2 (10 CHAR)  NOT NULL 
@@ -60,7 +60,7 @@ CREATE TABLE CONTRATO
 
 ALTER TABLE CONTRATO 
     ADD 
-    CHECK (estado IN ('Activo', 'Finalizado', 'Anulado')) 
+    CHECK (estado IN ('activo', 'finalizado', 'anulado')) 
 ;
 
 ALTER TABLE CONTRATO 
@@ -146,7 +146,7 @@ CREATE TABLE INSPECCION
 
 ALTER TABLE INSPECCION 
     ADD 
-    CHECK (condicion IN ('Buena', 'Dañada')) 
+    CHECK (condicion IN ('buena', 'dañada')) 
 ;
 
 ALTER TABLE INSPECCION 
@@ -163,7 +163,7 @@ CREATE TABLE MANTENIMIENTO
      fecha_fin                DATE , 
      descripcion              VARCHAR2 (250 CHAR)  NOT NULL , 
      costo                    NUMBER (10,2) , 
-     estado                   VARCHAR2 (35 CHAR) DEFAULT 'En Proceso'  NOT NULL , 
+     estado                   VARCHAR2 (35 CHAR) DEFAULT 'en proceso'  NOT NULL , 
      UNIDAD_id_unidad         VARCHAR2 (10 CHAR)  NOT NULL , 
      EMPLEADO_id_empleado     VARCHAR2 (10 CHAR)  NOT NULL , 
      INSPECCION_id_inspeccion VARCHAR2 (10 CHAR) 
@@ -172,7 +172,7 @@ CREATE TABLE MANTENIMIENTO
 
 ALTER TABLE MANTENIMIENTO 
     ADD 
-    CHECK (tipo IN ('Preventivo', 'Correctivo')) 
+    CHECK (tipo IN ('preventivo', 'correctivo')) 
 ;
 
 ALTER TABLE MANTENIMIENTO 
@@ -182,7 +182,7 @@ ALTER TABLE MANTENIMIENTO
 
 ALTER TABLE MANTENIMIENTO 
     ADD 
-    CHECK (estado IN ('En Proceso', 'Completado Satisfactoriamente', 'Completado Sin Exito')) 
+    CHECK (estado IN ('en proceso', 'completado satisfactoriamente', 'completado sin éxito')) 
 ;
 CREATE UNIQUE INDEX MANTENIMIENTO__IDX ON MANTENIMIENTO 
     ( 
@@ -260,7 +260,7 @@ ALTER TABLE PAGO
 
 ALTER TABLE PAGO 
     ADD 
-    CHECK (metodo_pago IN ('Efectivo', 'Tarjeta', 'Transferencia')) 
+    CHECK (metodo_pago IN ('efectivo', 'tarjeta', 'transferencia bancaria')) 
 ;
 
 ALTER TABLE PAGO 
@@ -284,7 +284,7 @@ CREATE TABLE UNIDAD
      id_unidad            VARCHAR2 (10 CHAR)  NOT NULL , 
      numero_serie         VARCHAR2 (50 CHAR)  NOT NULL , 
      fecha_adquisicion    DATE  NOT NULL , 
-     estado_operativo     VARCHAR2 (30) DEFAULT 'Disponible'  NOT NULL , 
+     estado_operativo     VARCHAR2 (30) DEFAULT 'disponible'  NOT NULL , 
      MODELO_id_modelo     VARCHAR2 (10 CHAR)  NOT NULL , 
      SUCURSAL_id_sucursal VARCHAR2 (10 CHAR)  NOT NULL 
     ) 
@@ -292,7 +292,7 @@ CREATE TABLE UNIDAD
 
 ALTER TABLE UNIDAD 
     ADD 
-    CHECK (estado_operativo IN ('Disponible', 'Alquilada', 'En Mantenimiento', 'Fuera de Servicio')) 
+    CHECK (estado_operativo IN ('disponible', 'alquilada', 'en mantenimiento', 'fuera de servicio')) 
 ;
 
 ALTER TABLE UNIDAD 

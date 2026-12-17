@@ -25,9 +25,24 @@ VALUES ('EMP-01', 'Carlos Mendoza', 'cmendoza@maquirent.gt', '5511-2233', DATE '
 INSERT INTO CLIENTE (id_cliente, tipo_cliente, tipo_documento, numero_documento, nombre_razon_social, direccion, telefono, correo)
 VALUES ('CLI-01', 'Empresa', 'NIT', '1234567-8', 'Constructora del Valle S.A.', 'Zona 11, Guatemala', '2333-4455', 'compras@delvalle.gt');
 
+INSERT INTO CLIENTE (id_cliente, tipo_cliente, tipo_documento, numero_documento, nombre_razon_social, direccion, telefono, correo)
+VALUES ('CLI-09', 'Empresa', 'NIT', '1234566-8', 'Constructora del Valle S.A.', 'Zona 11, Guatemala', '2433-4455', 'compras@delvalle.gt');
+
+
+
 -- P3. Inserta Catálogo (Categoría, Marca, Modelo) y Unidad válidos
 INSERT INTO CATEGORIA (id_categoria, nombre)
 VALUES ('CAT-01', 'Excavación');
+
+INSERT INTO CATEGORIA (id_categoria, nombre)
+VALUES ('CAT-02', 'KIWI-EXCABADORA');
+
+INSERT INTO CATEGORIA (id_categoria, nombre)
+VALUES ('CAT-03', 'KIWI-PULIDORA');
+
+SELECT * FROM CATEGORIA;
+
+SELECT * FROM CLIENTE;
 
 INSERT INTO MARCA (id_marca, nombre)
 VALUES ('MAR-01', 'Caterpillar');
@@ -75,7 +90,14 @@ VALUES ('UNI-02', 'CAT-SN-9001', DATE '2025-02-01', 'Disponible', 'MOD-01', 'SUC
 INSERT INTO CLIENTE (id_cliente, tipo_cliente, tipo_documento, numero_documento, nombre_razon_social, direccion, telefono, correo)
 VALUES ('CLI-02', 'Individual', 'DPI', '2345678900101', NULL, 'Zona 7, Mixco', '5500-9988', NULL);
 
+INSERT INTO CLIENTE (id_cliente, tipo_cliente, tipo_documento, numero_documento, nombre_razon_social, direccion, telefono, correo)
+VALUES ('CLI-02', 'Individual', 'DPI', '2345678900101', NULL, 'Zona 7, Mixco', '5500-9988', NULL);
+
+INSERT INTO CLIENTE (id_cliente, tipo_cliente, tipo_documento, numero_documento, nombre_razon_social, direccion, telefono, correo)
+VALUES ('CLI-02', 'Individual', 'DPI', '23456789001', NULL, 'Zona 7, Mixco', '5500-9988', NULL);
+
 -- N5. Rechaza un monto de pago no positivo (CHECK en PAGO.monto > 0)
 -- Error esperado: ORA-02290: check constraint violated
 INSERT INTO PAGO (id_pago, fecha_pago, monto, metodo_pago, CONTRATO_id_contrato)
 VALUES ('PAG-02', DATE '2026-12-04', -150.00, 'Efectivo', 'CON-01');
+
