@@ -1,4 +1,12 @@
 -- Consulta 01: Directorio de maquinaria disponible
+--
+-- Explicación: Lista todas las unidades cuyo estado operativo es 'disponible',
+-- mostrando su código, número de serie, modelo, marca, categoría, sucursal
+-- y la tarifa diaria vigente del modelo. Se une la tabla UNIDAD con MODELO,
+-- MARCA, CATEGORIA y SUCURSAL para obtener los nombres descriptivos en lugar
+-- de solo los IDs. Se ordena por nombre de sucursal, nombre de categoría y
+-- código de unidad numérico.
+
 SELECT u.id_unidad AS codigo_unidad,
        u.numero_serie,
        mo.nombre AS modelo,

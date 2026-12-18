@@ -1,4 +1,18 @@
--- Consulta 04: Disponibilidad de maquinaria por sucursal (incluye sucursales sin unidades)
+-- Consulta 04: Disponibilidad de maquinaria por sucursal
+-- (incluye sucursales sin unidades)
+--
+-- Explicación:
+-- Esta consulta resume el estado de las unidades por sucursal.
+-- Usa LEFT JOIN desde SUCURSAL hacia UNIDAD para que aparezcan todas las
+-- sucursales, incluso aquellas que todavía no tienen ninguna unidad asignada
+-- (en ese caso los conteos dan 0).
+-- COUNT(u.id_unidad) cuenta el total de unidades de la sucursal.
+-- Luego se usan SUM(CASE WHEN ...) para contar cuántas unidades están en
+-- cada estado operativo: 'disponible', 'alquilada', 'en mantenimiento' y
+-- 'fuera de servicio'. Cada CASE devuelve 1 si coincide el estado o 0 si no,
+-- y SUM los acumula.
+-- Se agrupa por código y nombre de sucursal, y se ordena por código numérico.
+
 SELECT s.id_sucursal AS codigo_sucursal,
        s.nombre AS sucursal,
        COUNT(u.id_unidad) AS total_unidades,
